@@ -1,0 +1,99 @@
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+.modal {
+  position: relative;
+  width: 100%;
+  max-width: 681px;
+  height: 100%;
+  max-height: 723px;
+   padding: 42px 144px 42px 144px;
+  background-color: var(--primary-dark);
+  border-radius: 48px;
+   align-items: center;
+  text-align: center;
+  color: var(--primary-light);
+  overflow-y:hidden ;
+ background-image: url("../images/background-modal-form.png");
+}
+
+  .modal-content{
+  margin-top: 0;
+  margin-bottom: 42px;
+}
+
+.modal-title {
+  font-family: "Play", sans-serif;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 1.2;
+  margin-bottom: 40px;
+}
+.modal-text {
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 1.2;
+  margin-top: 40px;
+  margin-bottom: 32px;
+}
+.modal-text .brand {
+  color: var(--color-brend-normal);
+}
+.input .input-field {
+  background-color: transparent;
+  border: 2px solid var(--color-secondary-dark);
+  border-radius: 32px;
+  width: 310px;
+  height: 52px;
+  width: 100%;
+  transition-property: all;
+  transition-duration:0.2s;
+}
+.input-field:focus{
+  border-color: var(--color-secondary-dark) ;
+  outline: none;
+}
+
+.input-field::placeholder{
+color: var(--primary-light);
+}
+
+
+.backdrop.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.modal-btn-close {
+  position: absolute;
+  right: 42px;
+  top: 42px;
+  background-color:transparent;
+border:none;
+width:32px;
+height:32px;
+padding:0;
+margin:0;
+ transition-property: all;
+  transition-duration:0.2s;
+}
+.modal-btn-close:hover {
+   border: 2px solid var(--color-brend-normal);
+   border-radius:8px;
+box-sizing: content-box;
+}
+.address-icon{
+position: relative;
+  align-items: center;
+}

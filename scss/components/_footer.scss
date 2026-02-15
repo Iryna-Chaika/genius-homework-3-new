@@ -1,0 +1,105 @@
+footer {
+  background-image: url("../images/footer-background.png");
+  /*background-image: url("../images/footer-photo-cosmetics.png");*/
+  background-color: var(--primary-dark);
+  background-repeat: repeat-x;
+  background-size: cover;
+  background-position: center;
+  padding: 56px 0;
+  position: relative;
+  /*padding-inline: 20px;*/
+}
+/*.footer-logo{
+  margin-left: 100px;
+}*/
+footer::after {
+  position: absolute;
+  width: 247px;
+  height: 152px;
+  bottom: 0;
+  right: 0;
+  background-repeat: no-repeat;
+  content: "";
+  background-image: url("../images/footer-photo-cosmetics.png");
+}
+.link-footer {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--primary-light);
+  text-decoration: none; 
+   transition-property: all;
+  transition-duration:0.2s;
+}
+.link-footer:hover {
+  font-size: 14px;
+  color: var(--color-brend-normal);
+  font-weight: 700;
+}
+.address-link {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--primary-light);
+  text-decoration: none;
+    transition-property: all;
+  transition-duration:0.2s;
+}
+.address-link:hover {
+  font-size: 14px;
+  color: var(--color-brend-normal);
+  font-weight: 700;
+}
+.address-icon {
+  fill: var(--primary-light);
+    transition-property: all;
+  transition-duration:0.2s;
+}
+.address-icon:hover {
+  fill: var(--color-brend-normal);
+  width: 42px;
+  height: 42px;
+}
+.address-copyright {
+  font-size: 14px;
+  color: #747272;
+  flex-grow: 1;
+}
+.footer-container {
+  display: flex;
+  gap: 20px;
+ }
+.footer-nav {
+  display: flex;
+  flex-basis: 55%;
+  gap: 20px;
+}
+.footer-logo {
+  flex-grow: 1;
+}
+.footer-menu {
+  flex-grow: 1;
+}
+.footer-address {
+  display: flex;
+  flex-basis: 45%;
+  gap: 200px;
+  }
+.address-list {
+  flex-grow: 1;
+   /* width: 192px;
+   height: 166px;*/
+
+}
+.address-icon-footer {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  flex-grow: 1;
+  padding-top: 16px;
+}
+.address-info {
+  flex-grow: 1;
+  width: 180px;
+    height: 50px;
+   font-size: 16px;
+   line-height: 1.5;
+        }

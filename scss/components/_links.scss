@@ -1,0 +1,23 @@
+.link {
+  color: var(--primary-dark);
+  text-decoration: none;
+  line-height: 1.5;
+  transition-property: all;
+  transition-duration:0.2s;
+}
+.link:hover {
+  color: var(--color-brend-normal);
+  font-weight: 700;
+}
+.link-footer {
+  color: var(--primary-light);
+  text-decoration: none;
+  line-height: 1.5;
+  font-size: 16px;
+  transition-property: all;
+  transition-duration:0.2s;
+}
+.link-footer:hover {
+  color: var(--color-brend-normal);
+  font-weight: 700;
+}

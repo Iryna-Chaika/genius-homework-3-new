@@ -1,0 +1,28 @@
+.carusel-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--primary-dark);
+  background-color: var(--primary-light);
+  cursor: pointer;
+  flex-shrink:0;
+  transition-property: all;
+  transition-duration:0.2s;
+}
+.carusel-button:hover {
+  background-color: var(--color-brend-normal);
+  border: 1px solid var(--primary-light);
+}
+.carusel-button.right {
+  transform: rotate(180deg);
+}
+.carusel-button:hover .carusel-arrov-icon {
+  fill: var(--primary-light);
+}
+.carusel-arrov-icon {
+  fill: var(--primary-dark);
+}

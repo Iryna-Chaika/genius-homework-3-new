@@ -1,0 +1,44 @@
+.container.priorities-contatiner {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  flex-grow: 1;
+  flex-direction: column;
+  padding-top: 176px;
+}
+.advantages-title {
+  font-family: "Play", sans-serif;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 1.2;
+  align-items: center;
+  text-align: center;
+}
+.advantages-title .brand {
+  color: var(--color-brend-normal);
+}
+.advantages-contatiner {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  flex-grow: 1;
+  justify-content: center;
+}
+.advantages-contatiner-content {
+  border: var(--primary-lights);
+  border-radius: 32px;
+  box-shadow: 0px 4px 4px 0 rgba(168, 198, 245, 0.38);
+  background-color: var(--primary-light);
+  border-color: var(--primary-light);
+  padding-top: 24px;
+  padding-bottom: 24px;
+  padding-left: 32px;
+  padding-right: 32px;
+  text-align: center;
+  width: 316px; 
+  height: 181px;
+}
+.advantages-icon {
+  fill: var(--color-brend-normal);
+  align-items: center;
+}

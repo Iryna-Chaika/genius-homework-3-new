@@ -1,0 +1,25 @@
+.modal-btn-open {
+  padding: 16px 32px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--primary-light);
+  background-color: var(--color-brend-normal);
+  border: 2px solid var(--color-brend-normal);
+  border-radius: 32px;
+  cursor: pointer;
+  transition-property: all;
+  transition-duration: 0.2s;}
+.modal-btn-open:hover {
+  color: var(--color-brend-normal);
+  background-color: transparent;
+  color: var(--primary-dark);
+}
+.modal-btn-open:focus {
+  color: var(--primary-light);
+  background-color: var(--color-brend-normal);
+}
+.modal-btn-open:active {
+  color: var(--primary-light);
+  background-color: var(--color-brend-normal);
+}
